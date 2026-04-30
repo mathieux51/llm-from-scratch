@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.python-version
+
+# uv
+.uv/
+
+# Training artifacts
+checkpoints/
+out/
+out-*/
+wandb/
+*.pt
+*.bin
+*.safetensors
+*.gguf
+data/
+!**/data/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
+.env.local
